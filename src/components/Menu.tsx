@@ -18,15 +18,15 @@ const menuItems = [
 
 export default function Menu() {
   return (
-    <section id="menu" className="py-24 px-6 relative">
+    <section id="menu" className="py-24 px-4 md:px-6 relative">
       <div className="max-w-7xl mx-auto">
-        <GlassCard className="p-8 md:p-12 border-white/60">
-          <div className="flex flex-col md:flex-row justify-between items-end mb-10 gap-4">
+        <GlassCard className="p-6 md:p-12 border-white/60">
+          <div className="flex flex-col md:flex-row justify-between items-start md:items-end mb-10 gap-4">
             <div>
-              <h2 className="text-4xl md:text-5xl font-bold text-brand-brown">Today's <span className="text-brand-accent">Selection</span></h2>
-              <p className="text-brand-brown/50 mt-2">Finest artisanal bakes prepared with local ingredients</p>
+              <h2 className="text-3xl md:text-5xl font-bold text-brand-brown">Today's <span className="text-brand-accent">Selection</span></h2>
+              <p className="text-brand-brown/50 mt-2 text-sm md:text-base">Finest artisanal bakes prepared with local ingredients</p>
             </div>
-            <span className="text-xs font-bold text-brand-brown/40 uppercase tracking-[0.3em] bg-white/20 px-4 py-2 rounded-full border border-white/30">
+            <span className="text-[10px] md:text-xs font-bold text-brand-brown/40 uppercase tracking-[0.2em] md:tracking-[0.3em] bg-white/20 px-4 py-2 rounded-full border border-white/30">
               Menu Panel 01
             </span>
           </div>
